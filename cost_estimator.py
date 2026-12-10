@@ -41,10 +41,10 @@ print("----- Cost Estimator -----")
 
 print("\nTotal token: ", count + Output_token)
 
-print("\nInput price: ",Input_price)
-print("Output price: ",Output_price)
+print("\nInput price in $: ",Input_price)
+print("Output price in $: ",Output_price)
 
-print(f"\nInput cost: {Input_cost:.8f}")
-print(f"Output_cost: {Output_cost:.8f}")
+print(f"\nInput cost: {Input_cost:.8f}$")
+print(f"Output_cost: {Output_cost:.8f}$")
 
-print(f"\nTotal cost: {total_cost:.8f}")
+print(f"\nTotal cost: {total_cost:.8f}$")
